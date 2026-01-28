@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipboard Landing Page</title>
+  <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cyan:#26baa4;
+      --blue:#6173ff;
+      --dark:#4c545d;
+      --gray:#9fabb2;
+      --light:#f5f6f8;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Bai Jamjuree',sans-serif;
+      color:var(--dark);
+      line-height:1.6;
+      text-align:center;
+    }
+    img{max-width:100%;display:block}
+    h1,h2,h3{font-weight:600}
+    p{color:var(--gray)}
+    .container{max-width:1100px;margin:auto;padding:0 1.5rem}
+
+    /* Header */
+    header{
+      background:url('images/bg-header-desktop.png') no-repeat top center/cover;
+      padding:6rem 0 4rem;
+    }
+    header img.logo{margin:0 auto 3rem}
+    header h1{font-size:2.5rem;margin-bottom:1rem}
+    header p{max-width:650px;margin:0 auto 2rem}
+
+    .buttons{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+    .btn{
+      padding:0.9rem 2rem;
+      border-radius:30px;
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    }
+    .btn.cyan{background:var(--cyan)}
+    .btn.blue{background:var(--blue)}
+    .btn:hover{opacity:0.85}
+
+    /* Sections */
+    section{padding:4rem 0}
+    .intro p{max-width:700px;margin:1rem auto 0}
+
+    .features{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:4rem;
+      align-items:center;
+      margin-top:4rem;
+    }
+    .features-text{text-align:left}
+    .features-text div{margin-bottom:2rem}
+
+    .access img{margin:3rem auto 0}
+
+    .tools{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:2rem;
+      margin-top:3rem;
+    }
+    .tools img{margin:0 auto 1.5rem}
+
+    .brands{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:2rem;
+      align-items:center;
+      margin-top:4rem;
+    }
+
+    .cta p{max-width:650px;margin:1rem auto 2rem}
+
+    /* Footer */
+    footer{
+      background:var(--light);
+      padding:3rem 0;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1fr 2fr 1fr;
+      gap:2rem;
+      align-items:center;
+    }
+    .footer-links{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:1rem;
+      text-align:left;
+    }
+    .footer-links a{
+      text-decoration:none;
+      color:var(--dark);
+    }
+    .footer-links a:hover{color:var(--cyan)}
+    .social{display:flex;justify-content:flex-end;gap:1.5rem}
+    .social a:hover{filter:brightness(0.5) sepia(1) hue-rotate(120deg)}
+
+    /* Responsive */
+    @media(max-width:900px){
+      .features{grid-template-columns:1fr;text-align:center}
+      .features-text{text-align:center}
+      .brands{grid-template-columns:repeat(2,1fr)}
+      .tools{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr;text-align:center}
+      .footer-links{text-align:center}
+      .social{justify-content:center}
+    }
+    @media(max-width:600px){
+      header{background:url('images/bg-header-mobile.png') no-repeat top center/cover}
+      header h1{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <img src="logo.svg" alt="Clipboard" class="logo">
+    <h1>A history of everything you copy</h1>
+    <p>Clipboard allows you to track and organize everything you copy. Instantly access your clipboard on all your devices.</p>
+    <div class="buttons">
+      <a href="#" class="btn cyan">Download for iOS</a>
+      <a href="#" class="btn blue">Download for Mac</a>
+    </div>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="container">
+    <h2>Keep track of your snippets</h2>
+    <p>Clipboard instantly stores any item you copy in the cloud, meaning you can access your snippets immediately on all your devices.</p>
+
+    <div class="features">
+      <img src="image-computer.png" alt="Computer">
+      <div class="features-text">
+        <div>
+          <h3>Quick Search</h3>
+          <p>Easily search your snippets by content, category, web address, application, and more.</p>
+        </div>
+        <div>
+          <h3>iCloud Sync</h3>
+          <p>Instantly saves and syncs snippets across all your devices.</p>
+        </div>
+        <div>
+          <h3>Complete History</h3>
+          <p>Retrieve any snippets from the first moment you started using the app.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="access">
+  <div class="container">
+    <h2>Access Clipboard anywhere</h2>
+    <p>Whether you’re on the go, or at your computer, you can access all your Clipboard snippets in a few simple clicks.</p>
+    <img src="image-devices.png" alt="Devices">
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Supercharge your workflow</h2>
+    <p>We’ve got the tools to boost your productivity.</p>
+
+    <div class="tools">
+      <div>
+        <img src="icon-blacklist.svg" alt="Blacklist">
+        <h3>Create blacklists</h3>
+        <p>Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
+      </div>
+      <div>
+        <img src="icon-text.svg" alt="Text">
+        <h3>Plain text snippets</h3>
+        <p>Remove unwanted formatting from copied text for a consistent look.</p>
+      </div>
+      <div>
+        <img src="icon-preview.svg" alt="Preview">
+        <h3>Sneak preview</h3>
+        <p>Quick preview of all snippets on your Clipboard for easy access.</p>
+      </div>
+    </div>
+
+    <div class="brands">
+      <img src="logo-google.png" alt="Google">
+      <img src="logo-ibm.png" alt="IBM">
+      <img src="logo-microsoft.png" alt="Microsoft">
+      <img src="logo-hp.png" alt="HP">
+      <img src="logo-vector-graphics.png" alt="Vector Graphics">
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Clipboard for iOS and Mac OS</h2>
+    <p>Available for free on the App Store. Download for Mac or iOS, sync with iCloud and you’re ready to start adding to your clipboard.</p>
+    <div class="buttons">
+      <a href="#" class="btn cyan">Download for iOS</a>
+      <a href="#" class="btn blue">Download for Mac</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <img src="logo.svg" alt="Clipboard" style="width:60px">
+    <div class="footer-links">
+      <a href="#">FAQs</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Press Kit</a>
+      <a href="#">Install Guide</a>
+    </div>
+    <div class="social">
+      <a href="#"><img src="icon-facebook.svg" alt="Facebook"></a>
+      <a href="#"><img src="icon-twitter.svg" alt="Twitter"></a>
+      <a href="#"><img src="icon-instagram.svg" alt="Instagram"></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
